@@ -1,4 +1,14 @@
+
 package com.coldchain.storage.platform.u202423162.storage.interfaces.rest.resources;
 
-public class CreateStorageBookingResource {
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
+
+public record CreateStorageBookingResource(
+        Long roomId,
+        String customerCode,
+        BigDecimal requestedCapacityAmount,
+        String requestedCapacityUnit,
+        LocalDateTime requestedAt
+) {
 }
