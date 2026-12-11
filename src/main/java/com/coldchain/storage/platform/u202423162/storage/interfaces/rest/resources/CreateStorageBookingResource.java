@@ -1,0 +1,4 @@
+package com.coldchain.storage.platform.u202423162.storage.interfaces.rest.resources;
+
+public class CreateStorageBookingResource {
+}
